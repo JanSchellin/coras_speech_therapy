@@ -47,6 +47,10 @@ Anforderungen behandelt.
 - [ ] Welche rechtlichen Seiten und Datenschutzinformationen werden benötigt?
   Derzeit ist in der Navigation ein Impressum, aber keine Datenschutzerklärung
   erkennbar.
+- [ ] Impressum vor Veröffentlichung rechtlich prüfen lassen: zuständige
+  Aufsichtsbehörde und ggf. Kammerzugehörigkeit klären; Beschäftigtenzahl am
+  31.12. des Vorjahres sowie Bereitschaft und etwaige Verpflichtung zur
+  Verbraucherschlichtung klären.
 
 ## Änderungsprotokoll
 
@@ -56,6 +60,7 @@ Anforderungen behandelt.
 | 2026-12-01 | Einstiegsbereich auf „Über mich“ für Desktop verkleinert: Bild, englisches Zitat und Abstände reduziert, damit der Seiteninhalt früher sichtbar wird. | `src/app/pages/about/about.css` | Erledigt; mobile Anordnung beibehalten |
 | 2026-12-01 | Nach Rückmeldung den Desktop-Einstieg nochmals deutlich verkleinert; Mindesthöhe entfernt und Bild, Zitat sowie Abstände weiter reduziert. | `src/app/pages/about/about.css` | Erledigt; mobile Anordnung beibehalten |
 | 2026-12-01 | Alle Footer-Links außer „Impressum“ entfernt; Praxisname bleibt als nicht verlinkter Text stehen. | `src/app/app.html`, `src/app/app.spec.ts` | Erledigt; Kopfnavigation unverändert |
+| 2026-12-01 | Impressum um bestätigte Inhaber-, Kontakt- und Berufsangaben sowie Links zu Berufsregelungen ergänzt. | `src/app/pages/imprint/`, `src/app/app.spec.ts` | Angaben zu Aufsicht/Kammer und Verbraucherschlichtung offen; rechtliche Prüfung vor Veröffentlichung erforderlich |
 
 ### Eintragsvorlage
 

@@ -46,4 +46,29 @@ describe('App', () => {
 
     fixture.destroy();
   });
+
+  it('shows the confirmed imprint details and contact links', async () => {
+    const fixture = TestBed.createComponent(App);
+    fixture.detectChanges();
+    await TestBed.inject(Router).navigateByUrl('/impressum');
+    fixture.detectChanges();
+    await fixture.whenStable();
+
+    const imprint = fixture.nativeElement.querySelector('app-imprint-page') as HTMLElement;
+    expect(imprint.textContent).toContain('Inhaberin: Cora-Zoé Grube');
+    expect(imprint.textContent).toContain('Niedersachsenstraße 64');
+    expect(imprint.textContent).toContain('Logopädin, verliehen in Deutschland');
+    expect(imprint.querySelector('a[href="tel:+4915172402762"]')?.textContent).toContain(
+      '+49 151 72402762',
+    );
+    expect(imprint.querySelector('a[href="mailto:therapie@logopaedie-grube.de"]')).not.toBeNull();
+    expect(
+      imprint.querySelector('a[href="https://www.gesetze-im-internet.de/logopg/"]'),
+    ).not.toBeNull();
+    expect(
+      imprint.querySelector('a[href="https://www.gesetze-im-internet.de/logapro/"]'),
+    ).not.toBeNull();
+
+    fixture.destroy();
+  });
 });

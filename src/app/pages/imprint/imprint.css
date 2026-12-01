@@ -1,15 +1,10 @@
-.imprint-hero .hero-inner {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  min-height: 18rem;
-  padding-block: 3rem 5rem;
-  align-items: center;
-}
-
 .imprint-content {
   position: relative;
   z-index: 1;
+}
+
+.imprint-content > h1 {
+  margin-bottom: 1.5rem;
 }
 
 .imprint-panel {
@@ -27,4 +22,15 @@
 
 .imprint-panel address {
   font-style: normal;
+}
+
+.imprint-panel h3 {
+  margin-block: 1.5rem 0.5rem;
+  font-size: 1.25rem;
+}
+
+.imprint-panel ul {
+  margin-block: 0.5rem 0;
+  padding-left: 1.5rem;
+  list-style: disc;
 }
