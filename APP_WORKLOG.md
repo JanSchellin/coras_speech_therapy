@@ -16,7 +16,8 @@ Anforderungen behandelt.
   - `/terminvergabe` – Informationen zu Ersttermin, Absagen, Kosten und Verordnungen
   - `/kontakt` – Kontaktdaten, Praxisadresse, Anfahrt und tierischer Hinweis
   - `/impressum` – Impressumsangaben
-- **Bedienung:** Gemeinsame Kopf- und Fußnavigation. Terminanfragen werden auf der
+- **Bedienung:** Gemeinsame Kopfnavigation; im Footer steht nur der Impressumslink.
+  Terminanfragen werden auf der
   Kontaktseite über Telefon oder E-Mail angestoßen; ein Online-Buchungsablauf ist im
   bisher geprüften Anwendungscode nicht erkennbar.
 - **Darstellung:** Deutsche Inhalte, Praxislogo und Praxis-/Personenfoto; globale
@@ -54,6 +55,7 @@ Anforderungen behandelt.
 | 2026-12-01 | Arbeitsdatei mit geprüftem App-Überblick, offenen Fragen und Protokoll angelegt. | `APP_WORKLOG.md` | Erledigt |
 | 2026-12-01 | Einstiegsbereich auf „Über mich“ für Desktop verkleinert: Bild, englisches Zitat und Abstände reduziert, damit der Seiteninhalt früher sichtbar wird. | `src/app/pages/about/about.css` | Erledigt; mobile Anordnung beibehalten |
 | 2026-12-01 | Nach Rückmeldung den Desktop-Einstieg nochmals deutlich verkleinert; Mindesthöhe entfernt und Bild, Zitat sowie Abstände weiter reduziert. | `src/app/pages/about/about.css` | Erledigt; mobile Anordnung beibehalten |
+| 2026-12-01 | Alle Footer-Links außer „Impressum“ entfernt; Praxisname bleibt als nicht verlinkter Text stehen. | `src/app/app.html`, `src/app/app.spec.ts` | Erledigt; Kopfnavigation unverändert |
 
 ### Eintragsvorlage
 

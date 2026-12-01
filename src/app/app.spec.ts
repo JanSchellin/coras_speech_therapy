@@ -21,7 +21,12 @@ describe('App', () => {
     expect(navigationText).toContain('Terminvergabe');
     expect(navigationText).toContain('Kontakt');
     expect(navigationText).not.toContain('Impressum');
-    expect(fixture.nativeElement.querySelector('footer').textContent).toContain('Impressum');
+    const footerLinks = fixture.nativeElement.querySelectorAll(
+      'footer a',
+    ) as NodeListOf<HTMLAnchorElement>;
+    expect(footerLinks).toHaveLength(1);
+    expect(footerLinks[0].textContent?.trim()).toBe('Impressum');
+    expect(footerLinks[0].getAttribute('href')).toBe('/impressum');
 
     const router = TestBed.inject(Router);
     const routeCopy = [
