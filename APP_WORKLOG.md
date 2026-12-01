@@ -1,0 +1,62 @@
+# App-Arbeitsstand
+
+Zentrale Datei, um den bekannten App-Kontext, offene Fragen und unsere Änderungen
+festzuhalten. Unbestätigte Angaben bleiben als Fragen markiert und werden nicht als
+Anforderungen behandelt.
+
+## Bekannter Stand
+
+- **Produkt:** Öffentliche Website der Praxis für Logopädie Cora-Zoé Grube.
+- **Technik:** Angular 21, TypeScript, eigenständige (standalone) Komponenten,
+  Angular Router; Tailwind CSS ist eingebunden, das Styling liegt überwiegend in
+  CSS-Dateien.
+- **Seiten und Routen:**
+  - `/` – Über mich
+  - `/leistungen` – Therapieangebot
+  - `/terminvergabe` – Informationen zu Ersttermin, Absagen, Kosten und Verordnungen
+  - `/kontakt` – Kontaktdaten, Praxisadresse, Anfahrt und tierischer Hinweis
+  - `/impressum` – Impressumsangaben
+- **Bedienung:** Gemeinsame Kopf- und Fußnavigation. Terminanfragen werden auf der
+  Kontaktseite über Telefon oder E-Mail angestoßen; ein Online-Buchungsablauf ist im
+  bisher geprüften Anwendungscode nicht erkennbar.
+- **Darstellung:** Deutsche Inhalte, Praxislogo und Praxis-/Personenfoto; globale
+  Styles enthalten responsive Anpassungen, sichtbare Tastaturfokusse und Regeln für
+  reduzierte Bewegung.
+- **Projektbefehle:** `npm start` startet `server.js`; `npm run build` erstellt den
+  Produktionsbuild; `npm test` führt die Tests aus.
+- **Tests:** Bisher ist ein App-Test sichtbar, der gemeinsame Navigation und
+  ausgewählte Inhalte der Routen prüft.
+- **Inhaltlicher Hinweis zur Aktualität:** Die Über-mich-Seite nennt eine
+  Praxiseröffnung im Jahr 2027. Ob diese Angabe weiterhin aktuell ist, ist offen.
+
+## Was vor bzw. während Änderungen noch zu klären ist
+
+- [ ] Was ist das konkrete Ziel der nächsten Änderung und woran erkennen wir, dass
+  sie gelungen ist?
+- [ ] Wer sind die wichtigsten Besucherinnen und Besucher, und welche Aufgaben
+  sollen sie auf der Website zuerst erledigen können?
+- [ ] Welche Angaben zu Eröffnung, Leistungen, Kosten, Absagen, Kontaktdaten und
+  Praxisstandort sind verbindlich und wer bestätigt deren Richtigkeit?
+- [ ] Soll die Terminvergabe weiterhin telefonisch/per E-Mail erfolgen oder ist
+  eine Online-Buchung bzw. ein Formular gewünscht?
+- [ ] Gibt es gewünschte Änderungen an Gestaltung, Tonalität, Sprache oder
+  Barrierefreiheit, und welche Geräte/Bildschirmgrößen sind besonders wichtig?
+- [ ] Wo wird die Website veröffentlicht (Domain/Hosting), und sind Integrationen
+  wie Backend, Karten, Analytics oder ein Kontaktformular vorgesehen?
+- [ ] Welche rechtlichen Seiten und Datenschutzinformationen werden benötigt?
+  Derzeit ist in der Navigation ein Impressum, aber keine Datenschutzerklärung
+  erkennbar.
+
+## Änderungsprotokoll
+
+| Datum | Änderung | Betroffene Bereiche | Status / Hinweise |
+| --- | --- | --- | --- |
+| 2026-12-01 | Arbeitsdatei mit geprüftem App-Überblick, offenen Fragen und Protokoll angelegt. | `APP_WORKLOG.md` | Erledigt |
+| 2026-12-01 | Einstiegsbereich auf „Über mich“ für Desktop verkleinert: Bild, englisches Zitat und Abstände reduziert, damit der Seiteninhalt früher sichtbar wird. | `src/app/pages/about/about.css` | Erledigt; mobile Anordnung beibehalten |
+| 2026-12-01 | Nach Rückmeldung den Desktop-Einstieg nochmals deutlich verkleinert; Mindesthöhe entfernt und Bild, Zitat sowie Abstände weiter reduziert. | `src/app/pages/about/about.css` | Erledigt; mobile Anordnung beibehalten |
+
+### Eintragsvorlage
+
+| Datum | Änderung | Betroffene Bereiche | Status / Hinweise |
+| --- | --- | --- | --- |
+| YYYY-MM-DD | Kurzbeschreibung | Dateien/Seiten/Funktionen | Geplant / In Arbeit / Erledigt |

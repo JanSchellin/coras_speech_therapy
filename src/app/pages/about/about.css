@@ -8,8 +8,7 @@
 .hero-inner {
   position: relative;
   display: grid;
-  min-height: clamp(29rem, 55vw, 42rem);
-  padding-block: 3rem 4rem;
+  padding-block: 1.25rem 1.5rem;
   align-items: center;
   grid-template-columns: 0.9fr 1.1fr;
   gap: clamp(1.5rem, 5vw, 5rem);
@@ -20,14 +19,15 @@
   max-width: 24rem;
   color: var(--navy);
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: clamp(2rem, 4.3vw, 3.9rem);
+  font-size: clamp(1.5rem, 2.2vw, 2.1rem);
   font-style: italic;
   line-height: 1.28;
 }
 
 .hero-photo {
-  width: 100%;
-  height: clamp(23rem, 46vw, 37rem);
+  width: min(100%, 16.5rem);
+  height: clamp(13rem, 17vw, 16.5rem);
+  justify-self: center;
   border-radius: 48% 52% 43% 57% / 37% 40% 60% 63%;
   object-fit: cover;
   object-position: center;
@@ -84,7 +84,6 @@
 
 @media (max-width: 720px) {
   .hero-inner {
-    min-height: unset;
     padding-block: 3rem 5rem;
     grid-template-columns: 1fr;
   }
