@@ -67,6 +67,12 @@ Anforderungen behandelt.
 | 2026-12-12 | Praxen im Kontakt-Artikel abhängig von der Bildschirmausrichtung angeordnet: im Querformat nebeneinander, im Hochformat untereinander. | `src/app/pages/contact/contact.css` | Erledigt |
 | 2026-12-12 | Praxisname im Header größer und fett formatiert, damit er deutlicher hervortritt. | `src/app/app.css` | Erledigt |
 | 2026-12-12 | Header-Praxisname nach Rückmeldung auf die Größe der Artikelüberschriften angehoben. | `src/app/app.css` | Erledigt; responsive Darstellung geprüft |
+| 2026-12-12 | Überschrift „Über mich“ auf die Größe der Kontakt-Artikelüberschriften angepasst und den Strich darüber entfernt. | `src/app/pages/about/about.html`, `src/app/pages/about/about.css` | Erledigt |
+| 2026-12-12 | Überschrift „Über mich“ auf Wunsch vollständig entfernt und den Abstand vor dem Beschreibungstext angepasst. | `src/app/pages/about/about.html`, `src/app/pages/about/about.css` | Erledigt |
+| 2026-12-12 | Spruch rechts auf der „Über mich“-Seite kleiner als das englische Zitat formatiert; Größen auch im mobilen Layout angepasst. | `src/app/pages/about/about.css` | Erledigt |
+| 2026-12-12 | Linie unter dem rechten Spruch auf der „Über mich“-Seite entfernt. | `src/app/pages/about/about.html`, `src/app/pages/about/about.css` | Erledigt |
+| 2026-12-12 | Weiße Ellipse im oberen Hintergrund und den Schatten am Foto auf der „Über mich“-Seite entfernt. | `src/app/pages/about/about.css` | Erledigt |
+| 2026-12-12 | Hellblauen Kreis hinter dem rechten Spruch um 10 % vergrößert. | `src/app/pages/about/about.css` | Erledigt |
 
 ### Eintragsvorlage
 

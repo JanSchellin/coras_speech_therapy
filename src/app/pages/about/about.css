@@ -1,8 +1,6 @@
 .about-hero {
   overflow: hidden;
-  background:
-    radial-gradient(ellipse at 86% 30%, rgb(255 255 255 / 84%) 0 17%, transparent 17.4%),
-    linear-gradient(118deg, #f3f9ff 4%, #d7ecff 68%, #c4e0fa);
+  background: linear-gradient(118deg, #f3f9ff 4%, #d7ecff 68%, #c4e0fa);
 }
 
 .hero-inner {
@@ -31,7 +29,6 @@
   border-radius: 48% 52% 43% 57% / 37% 40% 60% 63%;
   object-fit: cover;
   object-position: center;
-  box-shadow: 1.5rem 1.25rem 0 rgb(255 255 255 / 38%);
 }
 
 .about-section {
@@ -41,13 +38,8 @@
   gap: clamp(2rem, 6vw, 6rem);
 }
 
-.about-copy > .section-rule {
-  margin-bottom: 1.5rem;
-}
-
 .biography {
   display: grid;
-  margin-top: 1.5rem;
   gap: 1.2rem;
   font-size: 1.08rem;
   line-height: 1.6;
@@ -64,7 +56,7 @@
   justify-items: center;
   border-radius: 48% 52% 52% 48% / 44% 42% 58% 56%;
   background:
-    radial-gradient(ellipse at center, #f0f8fe 0 58%, transparent 59%),
+    radial-gradient(ellipse at center, #f0f8fe 0 64%, transparent 65%),
     radial-gradient(ellipse at center, #fff 0 66%, transparent 67%);
   color: var(--navy);
   text-align: center;
@@ -73,13 +65,9 @@
 .about-quote p {
   max-width: 17rem;
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: clamp(1.65rem, 2.5vw, 2.3rem);
+  font-size: clamp(1.4rem, 2vw, 1.9rem);
   font-style: italic;
   line-height: 1.5;
-}
-
-.about-quote .section-rule {
-  margin-top: 1.5rem;
 }
 
 @media (max-width: 720px) {
@@ -108,5 +96,9 @@
     position: static;
     min-height: 20rem;
     margin-top: 1rem;
+  }
+
+  .about-quote p {
+    font-size: clamp(1.65rem, 7vw, 2.2rem);
   }
 }
