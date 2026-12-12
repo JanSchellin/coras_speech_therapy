@@ -80,6 +80,14 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+.therapist-list {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  gap: 1rem;
+  list-style: none;
+}
+
 .contact-option {
   display: flex;
   align-items: center;
@@ -146,5 +154,11 @@
   .contact-option + .contact-option {
     padding-left: 0;
     border-left: 0;
+  }
+}
+
+@media (orientation: landscape) {
+  .therapist-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }

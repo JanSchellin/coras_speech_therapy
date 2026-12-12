@@ -89,4 +89,22 @@ describe('App', () => {
 
     fixture.destroy();
   });
+
+  it('lists the two therapists in the surrounding area on the contact page', async () => {
+    const fixture = TestBed.createComponent(App);
+    fixture.detectChanges();
+    await TestBed.inject(Router).navigateByUrl('/kontakt');
+    fixture.detectChanges();
+    await fixture.whenStable();
+
+    const contact = fixture.nativeElement.querySelector('app-contact-page') as HTMLElement;
+    expect(contact.textContent).toContain('Ergotherapiepraxis Miriam Mehnert');
+    expect(contact.textContent).toContain('Bahnhofstrasse 36');
+    expect(contact.textContent).toContain('27389 Lauenbrück');
+    expect(contact.textContent).toContain('Praxis für Logopädie Mirjam Mohn');
+    expect(contact.textContent).toContain('Verdener Straße 15a');
+    expect(contact.textContent).toContain('29640 Schneverdingen');
+
+    fixture.destroy();
+  });
 });

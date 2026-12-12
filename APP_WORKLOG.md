@@ -63,6 +63,8 @@ Anforderungen behandelt.
 | 2026-12-01 | Impressum um bestätigte Inhaber-, Kontakt- und Berufsangaben sowie Links zu Berufsregelungen ergänzt. | `src/app/pages/imprint/`, `src/app/app.spec.ts` | Angaben zu Aufsicht/Kammer und Verbraucherschlichtung offen; rechtliche Prüfung vor Veröffentlichung erforderlich |
 | 2026-12-12 | Linken Listenabstand in den Blöcken „Was Sie zum ersten Termin mitbringen sollten“ und „Kosten und Zuzahlungen“ entfernt. | `src/app/pages/appointments/appointments.css` | Erledigt |
 | 2026-12-12 | Telefonnummer und E-Mail-Adresse auf der Kontaktseite als `tel:`- und `mailto:`-Links umgesetzt. | `src/app/pages/contact/contact.html`, `src/app/app.spec.ts` | Erledigt |
+| 2026-12-12 | Artikel „Therapeuten im Umfeld“ mit den beiden genannten Praxen und Adressen am Ende der Kontaktseite ergänzt. | `src/app/pages/contact/contact.html`, `src/app/app.spec.ts` | Erledigt |
+| 2026-12-12 | Praxen im Kontakt-Artikel abhängig von der Bildschirmausrichtung angeordnet: im Querformat nebeneinander, im Hochformat untereinander. | `src/app/pages/contact/contact.css` | Erledigt |
 
 ### Eintragsvorlage
 
