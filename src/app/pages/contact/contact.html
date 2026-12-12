@@ -62,11 +62,56 @@
     <div class="panel-copy">
       <h2>Praxisadresse</h2>
       <div class="section-rule"></div>
-      <p class="address">
-        <strong>Praxis für Logopädie Cora-Zoé Grube</strong><br />Niedersachsenstraße 64<br />21255
-        Tostedt
-      </p>
+      <div class="address-map-layout">
+        <p class="address">
+          Praxis für Logopädie Cora-Zoé Grube<br />Niedersachsenstraße 64<br />21255 Tostedt
+        </p>
+        <figure class="address-map">
+          <button
+            type="button"
+            class="map-preview"
+            aria-haspopup="dialog"
+            aria-label="Anfahrtsskizze vergrößern"
+            (click)="mapDialog.showModal()"
+          >
+            <img
+              ngSrc="/images/anfahrtsskizze.png"
+              width="2168"
+              height="1456"
+              alt="Anfahrtsskizze zur Praxis mit markierter Zufahrt über den Brückenweg"
+            />
+          </button>
+          <figcaption class="map-attribution">
+            Kartendaten:
+            <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer"
+              >© OpenStreetMap-Mitwirkende</a
+            >, lizenziert unter
+            <a
+              href="https://opendatacommons.org/licenses/odbl/1-0/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >ODbL</a
+            >.
+          </figcaption>
+        </figure>
+      </div>
     </div>
+    <dialog #mapDialog class="map-dialog" aria-labelledby="map-dialog-title">
+      <div class="map-dialog-content">
+        <div class="map-dialog-header">
+          <h3 id="map-dialog-title">Anfahrtsskizze</h3>
+          <form method="dialog">
+            <button type="submit" class="map-dialog-close">Schließen</button>
+          </form>
+        </div>
+        <img
+          ngSrc="/images/anfahrtsskizze.png"
+          width="2168"
+          height="1456"
+          alt="Anfahrtsskizze zur Praxis mit markierter Zufahrt über den Brückenweg"
+        />
+      </div>
+    </dialog>
   </article>
 
   <article class="contact-panel directions-panel soft-panel">

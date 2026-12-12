@@ -78,6 +78,10 @@ Anforderungen behandelt.
 | 2026-12-12 | Im oberen „Leistungen“-Block ein Sprechblasen-Icon und den kurzen Strich unter der Überschrift ergänzt, passend zum Hausbesuche-Block. | `src/app/pages/services/services.html`, `src/app/app.spec.ts` | Erledigt |
 | 2026-12-12 | Erklärungstext und Störbild-Liste in den „Leistungen“-Block verschoben; anschließenden Hinweistext außerhalb belassen und vergrößert. | `src/app/pages/services/services.html`, `src/app/pages/services/services.css`, `src/app/app.spec.ts` | Erledigt |
 | 2026-12-12 | Icon im oberen Leistungsblock oben statt vertikal zentriert ausgerichtet. | `src/app/pages/services/services.html`, `src/app/pages/services/services.css` | Erledigt; Hausbesuche-Block unverändert |
+| 2026-12-12 | Anfahrtsskizze als anklickbare Vorschau mit nativem Vergrößerungsdialog im Adressblock ergänzt; OSM-/ODbL-Quellenhinweise verlinkt. | `src/app/pages/contact/contact.html`, `src/app/pages/contact/contact.css`, `public/images/anfahrtsskizze.png`, `src/app/app.spec.ts` | Erledigt |
+| 2026-12-12 | Adresse und Anfahrtsskizze im Querformat nebeneinander angeordnet; Hochformat bleibt untereinander. | `src/app/pages/contact/contact.html`, `src/app/pages/contact/contact.css` | Erledigt |
+| 2026-12-12 | Praxisname im Adressblock nicht mehr fett dargestellt. | `src/app/pages/contact/contact.html` | Erledigt |
+| 2026-12-12 | Vorschau der Anfahrtsskizze im Adressblock verkleinert; die vergrößerte Ansicht bleibt unverändert. | `src/app/pages/contact/contact.css` | Erledigt |
 
 ### Eintragsvorlage
 

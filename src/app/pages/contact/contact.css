@@ -70,6 +70,84 @@
   line-height: 1.5;
 }
 
+.address-map-layout {
+  display: grid;
+  gap: 1rem;
+}
+
+.address-map {
+  margin: 0;
+}
+
+.map-preview {
+  display: block;
+  width: min(85%, 18rem);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+  text-align: left;
+}
+
+.map-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+.map-attribution {
+  margin-top: 0.4rem;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.map-dialog {
+  width: min(96vw, 72rem);
+  max-width: none;
+  max-height: 92dvh;
+  padding: 1rem;
+  overflow: auto;
+  border: 0;
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.map-dialog::backdrop {
+  background: rgb(0 0 0 / 72%);
+}
+
+.map-dialog-header {
+  display: flex;
+  margin-bottom: 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.map-dialog-header h3 {
+  margin: 0;
+}
+
+.map-dialog-close {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--cobalt);
+  border-radius: 0.35rem;
+  background: #fff;
+  color: var(--cobalt);
+  cursor: pointer;
+}
+
+.map-dialog img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: calc(92dvh - 5rem);
+  margin-inline: auto;
+  object-fit: contain;
+}
+
 .directions-panel .panel-copy p + p {
   margin-top: 0.6rem;
 }
@@ -158,6 +236,12 @@
 }
 
 @media (orientation: landscape) {
+  .address-map-layout {
+    align-items: start;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 1.5rem;
+  }
+
   .therapist-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }

@@ -90,6 +90,31 @@ describe('App', () => {
     fixture.destroy();
   });
 
+  it('shows an attributed map preview and a dialog in the practice address panel', async () => {
+    const fixture = TestBed.createComponent(App);
+    fixture.detectChanges();
+    await TestBed.inject(Router).navigateByUrl('/kontakt');
+    fixture.detectChanges();
+    await fixture.whenStable();
+
+    const contact = fixture.nativeElement.querySelector('app-contact-page') as HTMLElement;
+    const addressPanel = Array.from(contact.querySelectorAll('.contact-panel')).find(
+      (panel) => panel.querySelector('h2')?.textContent?.trim() === 'Praxisadresse',
+    );
+    expect(addressPanel?.querySelector('.map-preview img')?.getAttribute('src')).toBe(
+      '/images/anfahrtsskizze.png',
+    );
+    expect(
+      addressPanel?.querySelector('.map-attribution a[href="https://www.openstreetmap.org/copyright"]'),
+    ).not.toBeNull();
+    expect(
+      addressPanel?.querySelector('a[href="https://opendatacommons.org/licenses/odbl/1-0/"]'),
+    ).not.toBeNull();
+    expect(addressPanel?.querySelector('dialog[aria-labelledby="map-dialog-title"] img')).not.toBeNull();
+
+    fixture.destroy();
+  });
+
   it('lists the two therapists in the surrounding area on the contact page', async () => {
     const fixture = TestBed.createComponent(App);
     fixture.detectChanges();
