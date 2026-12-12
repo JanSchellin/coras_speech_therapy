@@ -74,7 +74,8 @@
 
 .panel-copy ul {
   margin: 0.45rem 0 0;
-  padding-left: 1.5rem;
+  padding-left: 0;
+  list-style-position: inside;
 }
 
 .panel-copy li {
