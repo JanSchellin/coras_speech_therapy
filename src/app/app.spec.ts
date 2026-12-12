@@ -71,4 +71,22 @@ describe('App', () => {
 
     fixture.destroy();
   });
+
+  it('makes the contact page phone number and email address actionable', async () => {
+    const fixture = TestBed.createComponent(App);
+    fixture.detectChanges();
+    await TestBed.inject(Router).navigateByUrl('/kontakt');
+    fixture.detectChanges();
+    await fixture.whenStable();
+
+    const contact = fixture.nativeElement.querySelector('app-contact-page') as HTMLElement;
+    expect(contact.querySelector('a[href="tel:+4915172402762"]')?.textContent).toContain(
+      '+49 151 72402762',
+    );
+    expect(
+      contact.querySelector('a[href="mailto:therapie@logopaedie-grube.de"]')?.textContent,
+    ).toContain('therapie@logopaedie-grube.de');
+
+    fixture.destroy();
+  });
 });

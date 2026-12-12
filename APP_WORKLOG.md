@@ -62,6 +62,7 @@ Anforderungen behandelt.
 | 2026-12-01 | Alle Footer-Links außer „Impressum“ entfernt; Praxisname bleibt als nicht verlinkter Text stehen. | `src/app/app.html`, `src/app/app.spec.ts` | Erledigt; Kopfnavigation unverändert |
 | 2026-12-01 | Impressum um bestätigte Inhaber-, Kontakt- und Berufsangaben sowie Links zu Berufsregelungen ergänzt. | `src/app/pages/imprint/`, `src/app/app.spec.ts` | Angaben zu Aufsicht/Kammer und Verbraucherschlichtung offen; rechtliche Prüfung vor Veröffentlichung erforderlich |
 | 2026-12-12 | Linken Listenabstand in den Blöcken „Was Sie zum ersten Termin mitbringen sollten“ und „Kosten und Zuzahlungen“ entfernt. | `src/app/pages/appointments/appointments.css` | Erledigt |
+| 2026-12-12 | Telefonnummer und E-Mail-Adresse auf der Kontaktseite als `tel:`- und `mailto:`-Links umgesetzt. | `src/app/pages/contact/contact.html`, `src/app/app.spec.ts` | Erledigt |
 
 ### Eintragsvorlage
 
