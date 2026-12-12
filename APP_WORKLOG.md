@@ -73,6 +73,8 @@ Anforderungen behandelt.
 | 2026-12-12 | Linie unter dem rechten Spruch auf der „Über mich“-Seite entfernt. | `src/app/pages/about/about.html`, `src/app/pages/about/about.css` | Erledigt |
 | 2026-12-12 | Weiße Ellipse im oberen Hintergrund und den Schatten am Foto auf der „Über mich“-Seite entfernt. | `src/app/pages/about/about.css` | Erledigt |
 | 2026-12-12 | Hellblauen Kreis hinter dem rechten Spruch um 10 % vergrößert. | `src/app/pages/about/about.css` | Erledigt |
+| 2026-12-12 | 128×128-Favicon aus dem neuen Logo erzeugt und in der HTML-Kopfzeile eingebunden. | `public/images/favicon.png`, `src/index.html` | Erledigt |
+| 2026-12-12 | Header-Logo durch die bereitgestellte Grafik ersetzt; optimierte Bilddatei ergänzt und andere Logo-Verwendungen unverändert gelassen. | `src/app/app.html`, `src/app/app.css`, `public/images/logo_original_ohneText.png` | Erledigt |
 
 ### Eintragsvorlage
 
