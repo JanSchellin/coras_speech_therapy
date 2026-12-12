@@ -65,6 +65,8 @@ Anforderungen behandelt.
 | 2026-12-12 | Telefonnummer und E-Mail-Adresse auf der Kontaktseite als `tel:`- und `mailto:`-Links umgesetzt. | `src/app/pages/contact/contact.html`, `src/app/app.spec.ts` | Erledigt |
 | 2026-12-12 | Artikel „Therapeuten im Umfeld“ mit den beiden genannten Praxen und Adressen am Ende der Kontaktseite ergänzt. | `src/app/pages/contact/contact.html`, `src/app/app.spec.ts` | Erledigt |
 | 2026-12-12 | Praxen im Kontakt-Artikel abhängig von der Bildschirmausrichtung angeordnet: im Querformat nebeneinander, im Hochformat untereinander. | `src/app/pages/contact/contact.css` | Erledigt |
+| 2026-12-12 | Praxisname im Header größer und fett formatiert, damit er deutlicher hervortritt. | `src/app/app.css` | Erledigt |
+| 2026-12-12 | Header-Praxisname nach Rückmeldung auf die Größe der Artikelüberschriften angehoben. | `src/app/app.css` | Erledigt; responsive Darstellung geprüft |
 
 ### Eintragsvorlage
 

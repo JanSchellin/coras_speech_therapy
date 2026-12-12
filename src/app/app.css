@@ -40,7 +40,8 @@
   align-items: center;
   gap: 0.8rem;
   color: var(--cobalt);
-  font-size: 1.15rem;
+  font-size: clamp(1.5rem, 2vw, 1.8rem);
+  font-weight: 700;
   line-height: 1.18;
   text-decoration: none;
 }
