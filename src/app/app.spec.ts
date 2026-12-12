@@ -107,4 +107,23 @@ describe('App', () => {
 
     fixture.destroy();
   });
+
+  it('shows an icon and divider in the services heading panel', async () => {
+    const fixture = TestBed.createComponent(App);
+    fixture.detectChanges();
+    await TestBed.inject(Router).navigateByUrl('/leistungen');
+    fixture.detectChanges();
+    await fixture.whenStable();
+
+    const services = fixture.nativeElement.querySelector('app-services-page') as HTMLElement;
+    const headingPanel = services.querySelector('.home-visits');
+    expect(headingPanel?.querySelector('h2')?.textContent?.trim()).toBe('Leistungen');
+    expect(headingPanel?.querySelector('.home-icon svg')).not.toBeNull();
+    expect(headingPanel?.querySelector('.section-rule')).not.toBeNull();
+    expect(headingPanel?.querySelector('.lead-copy')).not.toBeNull();
+    expect(headingPanel?.querySelector('.therapy-list')).not.toBeNull();
+    expect(headingPanel?.contains(services.querySelector('.follow-up'))).toBe(false);
+
+    fixture.destroy();
+  });
 });

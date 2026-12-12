@@ -75,6 +75,9 @@ Anforderungen behandelt.
 | 2026-12-12 | Hellblauen Kreis hinter dem rechten Spruch um 10 % vergrößert. | `src/app/pages/about/about.css` | Erledigt |
 | 2026-12-12 | 128×128-Favicon aus dem neuen Logo erzeugt und in der HTML-Kopfzeile eingebunden. | `public/images/favicon.png`, `src/index.html` | Erledigt |
 | 2026-12-12 | Header-Logo durch die bereitgestellte Grafik ersetzt; optimierte Bilddatei ergänzt und andere Logo-Verwendungen unverändert gelassen. | `src/app/app.html`, `src/app/app.css`, `public/images/logo_original_ohneText.png` | Erledigt |
+| 2026-12-12 | Im oberen „Leistungen“-Block ein Sprechblasen-Icon und den kurzen Strich unter der Überschrift ergänzt, passend zum Hausbesuche-Block. | `src/app/pages/services/services.html`, `src/app/app.spec.ts` | Erledigt |
+| 2026-12-12 | Erklärungstext und Störbild-Liste in den „Leistungen“-Block verschoben; anschließenden Hinweistext außerhalb belassen und vergrößert. | `src/app/pages/services/services.html`, `src/app/pages/services/services.css`, `src/app/app.spec.ts` | Erledigt |
+| 2026-12-12 | Icon im oberen Leistungsblock oben statt vertikal zentriert ausgerichtet. | `src/app/pages/services/services.html`, `src/app/pages/services/services.css` | Erledigt; Hausbesuche-Block unverändert |
 
 ### Eintragsvorlage
 

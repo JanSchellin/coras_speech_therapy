@@ -9,21 +9,33 @@
 </section-->
 
 <section class="page-width page-content services-content">
-  <article class="home-visits soft-panel">
-  <h2>Leistungen</h2>
+  <article class="home-visits services-intro soft-panel">
+    <div class="home-icon" aria-hidden="true">
+      <svg viewBox="0 0 64 64" fill="none">
+        <path
+          d="M10 15a9 9 0 0 1 9-9h26a9 9 0 0 1 9 9v17a9 9 0 0 1-9 9H29L16 51v-10a9 9 0 0 1-6-9V15Z"
+        />
+        <circle cx="23" cy="24" r="1.5" />
+        <circle cx="32" cy="24" r="1.5" />
+        <circle cx="41" cy="24" r="1.5" />
+      </svg>
+    </div>
+    <div class="services-overview">
+      <h2>Leistungen</h2>
+      <div class="section-rule"></div>
+      <p class="lead-copy">
+        Die Logopädie umfasst die Diagnostik und Therapie von Sprach-, Sprech-, Stimm- und
+        Schluckstörungen sowie weiteren Beeinträchtigungen der Kommunikationsfähigkeit. Mein
+        therapeutisches Angebot richtet sich an Kinder, Jugendliche und Erwachsene und wird
+        individuell auf die jeweiligen Bedürfnisse, Fähigkeiten und Therapieziele abgestimmt.
+      </p>
+      <ul class="therapy-list">
+        @for (area of therapyAreas; track area) {
+          <li>{{ area }}</li>
+        }
+      </ul>
+    </div>
   </article>
-  <p class="lead-copy">
-    Die Logopädie umfasst die Diagnostik und Therapie von Sprach-, Sprech-, Stimm- und
-    Schluckstörungen sowie weiteren Beeinträchtigungen der Kommunikationsfähigkeit. Mein
-    therapeutisches Angebot richtet sich an Kinder, Jugendliche und Erwachsene und wird individuell
-    auf die jeweiligen Bedürfnisse, Fähigkeiten und Therapieziele abgestimmt.
-  </p>
-
-  <ul class="therapy-list soft-panel">
-    @for (area of therapyAreas; track area) {
-      <li>{{ area }}</li>
-    }
-  </ul>
 
   <p class="follow-up">
     Ihr Störungsbild ist nicht aufgeführt oder Sie sind sich unsicher, ob eine logopädische

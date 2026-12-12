@@ -32,8 +32,8 @@
 
 .therapy-list {
   display: grid;
-  margin: 1.5rem 0;
-  padding: 1.6rem 2rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
   gap: 0.55rem 2rem;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   list-style: none;
@@ -55,8 +55,8 @@
 }
 
 .follow-up {
-  margin-bottom: 1.3rem;
-  font-size: 1.08rem;
+  margin: 1.25rem 0 1.3rem;
+  font-size: clamp(1.15rem, 1.7vw, 1.3rem);
   line-height: 1.6;
 }
 
@@ -66,6 +66,10 @@
   align-items: center;
   grid-template-columns: 7rem 1fr;
   gap: 1.5rem;
+}
+
+.services-intro {
+  align-items: start;
 }
 
 .home-icon {
@@ -107,8 +111,7 @@
     font-size: 0.95rem;
   }
 
-  .therapy-list {
-    padding: 1.2rem;
+  .services-overview .therapy-list {
     gap: 0.45rem 0.7rem;
     grid-template-columns: 1fr;
   }
