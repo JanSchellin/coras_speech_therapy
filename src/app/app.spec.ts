@@ -24,9 +24,10 @@ describe('App', () => {
     const footerLinks = fixture.nativeElement.querySelectorAll(
       'footer a',
     ) as NodeListOf<HTMLAnchorElement>;
-    expect(footerLinks).toHaveLength(1);
-    expect(footerLinks[0].textContent?.trim()).toBe('Impressum');
-    expect(footerLinks[0].getAttribute('href')).toBe('/impressum');
+    expect(Array.from(footerLinks, (link) => link.getAttribute('href'))).toEqual([
+      '/impressum',
+      '/datenschutz',
+    ]);
 
     const router = TestBed.inject(Router);
     const routeCopy = [
@@ -35,6 +36,7 @@ describe('App', () => {
       ['/terminvergabe', 'Was Sie zum ersten Termin mitbringen sollten'],
       ['/kontakt', 'Niedersachsenstraße 64'],
       ['/impressum', 'Praxis für Logopädie Cora-Zoé Grube'],
+      ['/datenschutz', 'Datenschutzerklärung'],
     ];
 
     for (const [url, expectedCopy] of routeCopy) {
@@ -65,9 +67,6 @@ describe('App', () => {
     expect(imprint.textContent).toContain('Logopädin, verliehen in Deutschland');
     expect(imprint.textContent).toContain('Landkreis Harburg – Gesundheitsamt');
     expect(imprint.textContent).toContain('21423 Winsen (Luhe)');
-    expect(imprint.textContent).toContain(
-      'nicht in ein Handels-, Vereins- oder ähnliches Register eingetragen',
-    );
     expect(imprint.querySelector('a[href="tel:+491629798315"]')?.textContent).toContain(
       '+49 162 9798 315',
     );

@@ -16,7 +16,10 @@ Anforderungen behandelt.
   - `/terminvergabe` – Informationen zu Ersttermin, Absagen, Kosten und Verordnungen
   - `/kontakt` – Kontaktdaten, Praxisadresse, Anfahrt und tierischer Hinweis
   - `/impressum` – Impressumsangaben
-- **Bedienung:** Gemeinsame Kopfnavigation; im Footer steht nur der Impressumslink.
+  - `/datenschutz` – Datenschutzerklärung (Hosting und E-Mail: IONOS; bei Änderungen
+    an Anbietern, Cookies, Tracking oder Formularen anpassen)
+- **Bedienung:** Gemeinsame Kopfnavigation; im Footer stehen die Links zu Impressum
+  und Datenschutz.
   Terminanfragen werden auf der
   Kontaktseite über Telefon oder E-Mail angestoßen; ein Online-Buchungsablauf ist im
   bisher geprüften Anwendungscode nicht erkennbar.
@@ -44,9 +47,9 @@ Anforderungen behandelt.
   Barrierefreiheit, und welche Geräte/Bildschirmgrößen sind besonders wichtig?
 - [ ] Wo wird die Website veröffentlicht (Domain/Hosting), und sind Integrationen
   wie Backend, Karten, Analytics oder ein Kontaktformular vorgesehen?
-- [ ] Welche rechtlichen Seiten und Datenschutzinformationen werden benötigt?
-  Derzeit ist in der Navigation ein Impressum, aber keine Datenschutzerklärung
-  erkennbar.
+- [ ] Datenschutzerklärung vor Veröffentlichung rechtlich prüfen lassen, den
+  Auftragsverarbeitungsvertrag mit IONOS abschließen und die Speicherdauer der
+  Server-Protokolle (7 Tage) im IONOS-Vertrag bestätigen.
 - [ ] Impressum vor Veröffentlichung rechtlich prüfen lassen: zuständige
   Aufsichtsbehörde und ggf. Kammerzugehörigkeit klären; Beschäftigtenzahl am
   31.12. des Vorjahres sowie Bereitschaft und etwaige Verpflichtung zur

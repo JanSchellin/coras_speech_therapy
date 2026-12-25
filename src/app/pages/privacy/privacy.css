@@ -1,0 +1,10 @@
+.imprint-content h1,
+.imprint-content h2,
+.imprint-content h3 {
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+.imprint-panel p + p {
+  margin-top: 0.75rem;
+}

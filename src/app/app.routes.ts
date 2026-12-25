@@ -25,6 +25,10 @@ export const routes: Routes = [
       import('./pages/imprint/imprint').then((page) => page.ImprintPage),
   },
   {
+    path: 'datenschutz',
+    loadComponent: () => import('./pages/privacy/privacy').then((page) => page.PrivacyPage),
+  },
+  {
     path: '**',
     redirectTo: '',
   },

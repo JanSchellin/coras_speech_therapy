@@ -1,0 +1,16 @@
+# Auf dem Webserver in ".htaccess" umbenennen (neben index.html).
+
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Vorhandene Dateien und Ordner direkt ausliefern
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Unterseiten wie /impressum an die App weiterleiten; fehlende Dateien bleiben 404
+  RewriteCond %{REQUEST_URI} !\.[^/]+$
+  RewriteRule ^ /index.html [L]
+</IfModule>

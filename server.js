@@ -10,9 +10,16 @@ const app = express();
 
 const port = process.env.PORT || 3001;
 
-app.use(express.static(__dirname + '/dist/coras_speech_therapy/browser'));
+const root = path.join(__dirname, 'dist/coras_speech_therapy/browser');
 
-app.get('/', (req, res) => res.sendFile(path.join(__dirname)));
+app.use(express.static(root));
+
+// Angular routes such as /impressum exist only in the client; missing files must stay 404.
+app.use((req, res, next) => {
+  const isPage = ['GET', 'HEAD'].includes(req.method) && !path.extname(req.path);
+  if (!isPage) return next();
+  res.sendFile('index.html', { root });
+});
 
 const server = http.createServer(app);
 
