@@ -44,6 +44,11 @@ describe('App', () => {
       expect(fixture.nativeElement.textContent).toContain(expectedCopy);
     }
 
+    await router.navigateByUrl('/terminvergabe');
+    fixture.detectChanges();
+    await fixture.whenStable();
+    expect(fixture.nativeElement.textContent).toContain('Verordnungsgebühr von 15 €');
+
     fixture.destroy();
   });
 
@@ -58,8 +63,13 @@ describe('App', () => {
     expect(imprint.textContent).toContain('Inhaberin: Cora-Zoé Grube');
     expect(imprint.textContent).toContain('Niedersachsenstraße 64');
     expect(imprint.textContent).toContain('Logopädin, verliehen in Deutschland');
-    expect(imprint.querySelector('a[href="tel:+4915172402762"]')?.textContent).toContain(
-      '+49 151 72402762',
+    expect(imprint.textContent).toContain('Landkreis Harburg – Gesundheitsamt');
+    expect(imprint.textContent).toContain('21423 Winsen (Luhe)');
+    expect(imprint.textContent).toContain(
+      'nicht in ein Handels-, Vereins- oder ähnliches Register eingetragen',
+    );
+    expect(imprint.querySelector('a[href="tel:+491629798315"]')?.textContent).toContain(
+      '+49 162 9798 315',
     );
     expect(imprint.querySelector('a[href="mailto:therapie@logopaedie-grube.de"]')).not.toBeNull();
     expect(
@@ -80,8 +90,8 @@ describe('App', () => {
     await fixture.whenStable();
 
     const contact = fixture.nativeElement.querySelector('app-contact-page') as HTMLElement;
-    expect(contact.querySelector('a[href="tel:+4915172402762"]')?.textContent).toContain(
-      '+49 151 72402762',
+    expect(contact.querySelector('a[href="tel:+491629798315"]')?.textContent).toContain(
+      '+49 162 9798 315',
     );
     expect(
       contact.querySelector('a[href="mailto:therapie@logopaedie-grube.de"]')?.textContent,
