@@ -166,6 +166,23 @@
   list-style: none;
 }
 
+.practice-locations {
+  display: grid;
+  gap: 1rem;
+  margin-top: 0.35rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.practice-location {
+  font-style: normal;
+  line-height: 1.5;
+}
+
+.practice-location + .practice-location {
+  padding-left: 1rem;
+  border-left: 1px solid #9ab4d4;
+}
+
 .contact-option {
   display: flex;
   align-items: center;
@@ -231,6 +248,17 @@
 
   .contact-option + .contact-option {
     padding-left: 0;
+    border-left: 0;
+  }
+
+  .practice-locations {
+    grid-template-columns: 1fr;
+  }
+
+  .practice-location + .practice-location {
+    padding-top: 0.75rem;
+    padding-left: 0;
+    border-top: 1px solid #9ab4d4;
     border-left: 0;
   }
 }

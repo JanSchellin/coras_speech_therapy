@@ -138,6 +138,8 @@ describe('App', () => {
     expect(contact.textContent).toContain('Praxis für Logopädie Mirjam Mohn');
     expect(contact.textContent).toContain('Verdener Straße 15a');
     expect(contact.textContent).toContain('29640 Schneverdingen');
+    expect(contact.textContent).toContain('Glüsinger Weg 7');
+    expect(contact.textContent).toContain('21255 Tostedt');
 
     fixture.destroy();
   });
